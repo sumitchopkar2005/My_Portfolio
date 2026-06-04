@@ -1,0 +1,237 @@
+/**
+ * CUSTOM ICONS
+ * 
+ * Custom icon styles for social media and other icons
+ */
+
+/* Logo icon styles */
+
+/* SVG Social Media Icons */
+svg.social-icon {
+    width: 32px;
+    height: 32px;
+    display: inline-block;
+    vertical-align: middle;
+    fill: currentColor;
+    transition: all var(--transition-fast);
+}
+
+svg.social-icon.gfg-icon {
+    width: 32px;
+    height: 32px;
+}
+
+/* Scaler logo icon */
+.scaler-icon {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    background-image: url('../../assets/images/scaler-logo.svg');
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    vertical-align: middle;
+    transition: all var(--transition-fast);
+}
+
+/* GeeksforGeeks logo icon */
+.geeksforgeeks-icon {
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm0 2c5.523 0 10 4.477 10 10s-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2zm0 2c-4.418 0-8 3.582-8 8s3.582 8 8 8 8-3.582 8-8-3.582-8-8-8zm-3 6h6v1h-6zm0 3h4v1h-4z"/></svg>');
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    vertical-align: middle;
+    transition: all var(--transition-fast);
+}
+
+/* Small Scaler icon for certifications */
+.scaler-icon-small {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    background-image: url('../../assets/images/scaler-logo.svg');
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    vertical-align: middle;
+}
+
+/* Coursera styling */
+.coursera-badge i {
+    font-size: 14px;
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+/* Adjust Scaler logo in social links */
+.social-link .scaler-icon {
+    width: 22px;
+    height: 22px;
+    position: relative;
+    top: 0; /* Fine-tune vertical alignment */
+}
+
+/* Adjust GeeksforGeeks logo in social links */
+.social-link .geeksforgeeks-icon {
+    width: 26px;
+    height: 26px;
+    position: relative;
+    top: 0;
+}
+
+/* Adjust Scaler logo color on hover */
+.social-link:hover .scaler-icon {
+    filter: brightness(0) invert(1); /* Makes the SVG white when parent is hovered */
+}
+
+/* Adjust GeeksforGeeks logo color on hover */
+.social-link:hover .geeksforgeeks-icon {
+    filter: brightness(0) invert(1); /* Makes the SVG white when parent is hovered */
+}
+
+/* Footer specific adjustments */
+.footer-social .social-link .scaler-icon {
+    width: 22px;
+    height: 22px;
+}
+
+.footer-social .social-link .geeksforgeeks-icon {
+    width: 26px;
+    height: 26px;
+}
+
+/* Dark theme adjustments */
+.dark-theme .social-link .scaler-icon {
+    filter: brightness(0.9); /* Slightly adjust brightness for dark theme */
+}
+
+/* Certification Badge Styles */
+.cert-logo-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--bg-color-alt);
+    border-radius: 12px;
+    padding: 2px 8px;
+    margin-left: 6px;
+    border: 1px solid var(--border-color);
+    position: relative;
+    top: -1px;
+    transition: all var(--transition-fast);
+    min-width: 24px;
+    min-height: 16px;
+}
+
+.hackerrank-badge i {
+    font-size: 14px;
+    color: var(--primary-color);
+}
+
+/* Scaler badge for certifications */
+.scaler-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--bg-color-alt);
+    border-radius: 12px;
+    padding: 2px 8px;
+    margin-left: 6px;
+    border: 1px solid var(--border-color);
+    position: relative;
+    top: -1px;
+    transition: all var(--transition-fast);
+}
+
+/* Special styling for platform certifications */
+.scaler-cert {
+    border: 1px solid rgba(var(--primary-color-rgb), 0.15);
+    background: linear-gradient(
+        to bottom right,
+        var(--card-bg),
+        var(--card-bg),
+        rgba(var(--primary-color-rgb), 0.05)
+    );
+}
+
+.coursera-cert {
+    border: 1px solid rgba(var(--primary-color-rgb), 0.15);
+    background: linear-gradient(
+        to bottom right,
+        var(--card-bg),
+        var(--card-bg),
+        rgba(var(--primary-color-rgb), 0.05)
+    );
+}
+
+.hackerrank-cert {
+    border: 1px solid rgba(var(--primary-color-rgb), 0.15);
+    background: linear-gradient(
+        to bottom right,
+        var(--card-bg),
+        var(--card-bg),
+        rgba(var(--primary-color-rgb), 0.05)
+    );
+}
+
+.cert-card:hover .scaler-badge {
+    background-color: var(--primary-color);
+    transform: scale(1.05);
+}
+
+.cert-card:hover .scaler-badge .scaler-icon-small {
+    filter: brightness(0) invert(1);
+}
+
+/* Coursera badge hover */
+.cert-card:hover .coursera-badge {
+    background-color: var(--primary-color);
+    transform: scale(1.05);
+}
+
+.cert-card:hover .coursera-badge i {
+    color: white;
+}
+
+/* HackerRank badge hover */
+.cert-card:hover .hackerrank-badge {
+    background-color: var(--primary-color);
+    transform: scale(1.05);
+}
+
+.cert-card:hover .hackerrank-badge i {
+    color: white;
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+    .social-link .scaler-icon {
+        width: 18px;
+        height: 18px;
+    }
+    
+    .social-link .geeksforgeeks-icon {
+        width: 20px;
+        height: 20px;
+    }
+      .scaler-icon-small {
+        width: 12px;
+        height: 12px;
+    }
+    
+    .coursera-badge i {
+        font-size: 12px;
+    }
+    
+    .hackerrank-badge i {
+        font-size: 12px;
+    }
+    
+    .cert-logo-badge {
+        padding: 1px 6px;
+        min-width: 20px;
+        min-height: 14px;
+    }
+}

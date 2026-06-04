@@ -1,0 +1,487 @@
+/**
+ * HERO COMPONENT
+ * 
+ * Styles for the hero/banner section
+ */
+
+/* Hero Section */
+.hero {
+    background-color: var(--bg-color);
+    padding-top: 100px;
+    padding-bottom: 3rem;
+    overflow: hidden;
+    position: relative;
+    min-height: calc(100vh - 0px);
+    display: flex;
+    align-items: center;
+}
+
+.hero .container {
+    position: relative;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--spacing-sm);
+    z-index: 2;
+}
+
+/* Hero Content */
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+    position: relative;
+}
+
+.hero-text {
+    flex: 1;
+    max-width: 600px;
+}
+
+/* Text styling improvements */
+.hero-greeting {
+    color: var(--primary-color);
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    display: block;
+    font-weight: 500;
+    animation: fadeIn 0.8s ease-out;
+}
+
+.hero-name {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: var(--text-color);
+    margin-bottom: 0.5rem;
+    line-height: 1.2;
+    animation: fadeIn 1s ease-out;
+}
+
+.hero-title {
+    font-size: 1.5rem;
+    color: var(--text-color-light);
+    margin-bottom: 1.5rem;
+    font-weight: 500;
+    line-height: 1.4;
+    animation: fadeIn 1.2s ease-out;
+}
+
+.hero-description {
+    margin-bottom: 2rem;
+    color: var(--text-color-light);
+    font-size: 1.1rem;
+    line-height: 1.6;
+    animation: fadeIn 1.4s ease-out;
+}
+
+/* Hero CTA Button */
+.hero-cta {
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+    animation: fadeIn 1.6s ease-out;
+}
+
+.hero-cta .btn {
+    padding: 0.75rem 2rem;
+    font-weight: 500;
+    border-radius: var(--border-radius-md);
+    transition: all var(--transition-fast);
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+}
+
+.hero-cta .btn-primary {
+    background-color: var(--primary-color);
+    color: white;
+    border: 2px solid var(--primary-color);
+}
+
+.hero-cta .btn-primary:hover {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(67, 97, 238, 0.3);
+}
+
+.hero-cta .btn-secondary {
+    background-color: transparent;
+    color: var(--text-color);
+    border: 2px solid var(--border-color);
+}
+
+.hero-cta .btn-secondary:hover {
+    background-color: var(--bg-color-alt);
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+    transform: translateY(-3px);
+}
+
+/* Social Media Icons */
+.social-links {
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 2rem;
+    animation: fadeIn 1.8s ease-out;
+}
+
+.social-link {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background-color: var(--bg-color-alt);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary-color);
+    font-size: 1.8rem;
+    transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+    text-decoration: none;
+    border: 2px solid var(--border-color);
+    box-shadow: 0 4px 12px rgba(67, 97, 238, 0.1);
+    position: relative;
+}
+
+.social-link:hover {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    color: white;
+    transform: translateY(-8px) scale(1.1);
+    box-shadow: 0 12px 28px rgba(67, 97, 238, 0.4);
+    border-color: var(--secondary-color);
+}
+
+/* SVG Social Icons */
+.social-icon {
+    width: 32px;
+    height: 32px;
+    fill: currentColor;
+}
+
+.social-svg-icon {
+    width: 32px;
+    height: 32px;
+    display: inline-block;
+    vertical-align: middle;
+    transition: all var(--transition-fast);
+}
+
+.social-svg-icon.leetcode-icon {
+    filter: invert(0.3) brightness(1.1) sepia(0.6) saturate(2) hue-rotate(206deg);
+}
+
+.social-link:hover .social-svg-icon.leetcode-icon {
+    filter: invert(1);
+}
+
+.social-svg-icon.gfg-icon {
+    filter: invert(0.3) brightness(1.1) sepia(0.6) saturate(2) hue-rotate(206deg);
+}
+
+.social-link:hover .social-svg-icon.gfg-icon {
+    filter: invert(1);
+}
+
+/* Hero Image */
+.hero-image {
+    flex-shrink: 0;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+    animation: fadeIn 1.5s ease-out;
+    perspective: 1000px;
+    cursor: pointer;
+    transition: filter 0.3s ease;
+}
+
+.hero-image:hover {
+    filter: brightness(1.05);
+}
+
+/* Rotating border glow effect */
+.hero-image:before {
+    content: '';
+    position: absolute;
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    background: linear-gradient(
+        45deg,
+        var(--primary-color) 0%,
+        var(--accent-color) 25%,
+        var(--primary-color) 50%,
+        var(--secondary-color) 75%,
+        var(--primary-color) 100%
+    );
+    opacity: 0.2;
+    z-index: -1;
+    animation: rotateBorder 6s linear infinite;
+    filter: blur(8px);
+}
+
+/* Pulsing shadow layer */
+.hero-image:after {
+    content: '';
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: radial-gradient(circle, var(--primary-color) 0%, transparent 70%);
+    opacity: 0;
+    z-index: -2;
+    animation: shadowPulse 3s ease-in-out infinite;
+    filter: blur(20px);
+}
+
+.hero-image img.profile-image {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--primary-color);
+    box-shadow: 
+        0 10px 30px var(--shadow-color),
+        0 0 0 0 var(--primary-color),
+        inset 0 0 20px rgba(67, 97, 238, 0.1);
+    position: relative;
+    z-index: 1;
+    transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+    animation: 
+        float 4s ease-in-out infinite,
+        gentleRotate 8s ease-in-out infinite;
+}
+
+.hero-image:hover img.profile-image {
+    transform: scale(1.05) rotateZ(5deg);
+    box-shadow: 
+        0 15px 40px rgba(67, 97, 238, 0.4),
+        0 0 30px var(--primary-color),
+        inset 0 0 20px rgba(67, 97, 238, 0.2);
+    border: 3px solid var(--secondary-color);
+}
+
+/* Background elements */
+.hero-bg-element {
+    position: absolute;
+    z-index: 0;
+    opacity: 0.1;
+}
+
+.hero-bg-circle {
+    width: 600px;
+    height: 600px;
+    border-radius: 50%;
+    background-color: var(--primary-color);
+    position: absolute;
+    top: -100px;
+    right: -200px;
+    z-index: 0;
+    opacity: 0.05;
+}
+
+/* Scroll Down Button */
+.scroll-down {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    animation: bounce 2s infinite;
+    z-index: 2;
+}
+
+.scroll-down a {
+    color: var(--primary-color);
+    font-size: 1.5rem;
+    transition: all var(--transition-fast);
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: var(--bg-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 3px 10px var(--shadow-color);
+}
+
+.scroll-down a:hover {
+    color: white;
+    background-color: var(--primary-color);
+    transform: translateY(4px);
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0) translateX(-50%);
+    }
+    40% {
+        transform: translateY(-10px) translateX(-50%);
+    }
+    60% {
+        transform: translateY(-5px) translateX(-50%);
+    }
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        opacity: 0.1;
+    }
+    50% {
+        transform: scale(1.05);
+        opacity: 0.15;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 0.1;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Animation for hero image */
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+/* Gentle rotation animation */
+@keyframes gentleRotate {
+    0%, 100% {
+        transform: rotateZ(0deg);
+    }
+    25% {
+        transform: rotateZ(2deg);
+    }
+    50% {
+        transform: rotateZ(0deg);
+    }
+    75% {
+        transform: rotateZ(-2deg);
+    }
+}
+
+/* Rotating glow border effect */
+@keyframes rotateBorder {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* Pulsing shadow effect */
+@keyframes shadowPulse {
+    0%, 100% {
+        opacity: 0.1;
+        transform: scale(0.95);
+    }
+    50% {
+        opacity: 0.3;
+        transform: scale(1.1);
+    }
+}
+
+/* Responsive styles */
+@media screen and (max-width: 992px) {
+    .hero-name {
+        font-size: 3rem;
+    }
+    
+    .hero-image img.profile-image {
+        width: 240px;
+        height: 240px;
+    }
+    
+    .hero-image:before {
+        width: 280px;
+        height: 280px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .hero {
+        padding-top: 100px;
+        min-height: auto;
+        padding-bottom: 5rem;
+    }
+    
+    .hero-content {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 2rem;
+    }
+    
+    .hero-text {
+        max-width: 100%;
+    }
+    
+    .hero-cta {
+        justify-content: center;
+    }
+    
+    .social-links {
+        justify-content: center;
+    }
+    
+    .hero-name {
+        font-size: 2.5rem;
+    }
+    
+    .hero-title {
+        font-size: 1.3rem;
+    }
+    
+    .scroll-down {
+        bottom: 20px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .hero-name {
+        font-size: 2.2rem;
+    }
+    
+    .hero-title {
+        font-size: 1.1rem;
+    }
+    
+    .hero-image img.profile-image {
+        width: 200px;
+        height: 200px;
+    }
+    
+    .hero-image:before {
+        width: 240px;
+        height: 240px;
+    }
+    
+    .hero-cta {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .hero-cta .btn {
+        width: 100%;
+    }
+}
